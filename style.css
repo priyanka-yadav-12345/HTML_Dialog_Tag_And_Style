@@ -1,0 +1,35 @@
+dialog:open::backdrop{
+ background-color:rgba(71, 9, 69, 0.7);
+ backdrop-filter:blur(2px);
+}
+dialog{
+    background:pink;
+    border:10px solid #fff;
+    padding:40px;
+    box-sizing:border-box;
+    margin:100px auto;
+   /* width:50%;*/
+  /* inset:auto;*/
+  /* left:0;*/
+  right:0;
+   bottom:0;
+   width:clamp(380px, 50vw ,800px);
+   border-radius:20px;
+
+}
+dialog button{
+  /*  color:#fff;
+    background:tomato;*/
+    background:lightblue;
+    border:0;
+    padding:5px;
+    position:absolute;
+    right:0;
+    top:0;
+}
+html{
+    scrollbar-gutter:stable;
+}
+html:has(#my-dialog[open]){
+    overflow:hidden;
+}
